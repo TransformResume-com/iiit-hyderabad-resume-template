@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iiit-hyderabad-resume-template?ref=github)
 
-![IIIT Hyderabad Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25961-50d0-70b1-a5f0-c24a2f39eb77/1796801409068.webp)
+![IIIT Hyderabad Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25961-50d0-70b1-a5f0-c24a2f39eb77/1796801409068.webp)
 
 [Download the sample PDF](iiit-hyderabad-resume-template.pdf)
 
